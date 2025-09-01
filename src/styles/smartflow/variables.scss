@@ -1,0 +1,138 @@
+$main-background: #1E2328;
+$grey-color: #8C8C8C;
+$grey-main: #A6A6A6;
+$grey-dark: #757575;
+$grey-light: #F3F5F5;
+$grey-lightest: #E8E8E8;
+$grey-border: #0000001A;
+$grey-border-light: #F6F6F6;
+$white: #fff;
+$black: #000;
+$green-main: #00997A;
+$green-light: #DAF7F1;
+$error-main: #FF5E5B;
+
+$white-30: #ffffff30;
+$white-70: #ffffff70;
+
+$main-color: #1F1F1F;
+$primary-color: #090909;
+$accent-color: #00A1FA;
+
+$font-color: #1F1F1F;
+$main-font: #1F1F1F;
+$navbar-background: #F3F5F5;
+$border-main:  #E8E8E8;
+$card-background: #fff;
+$input-background: #fff;
+$input-border-color: #dee2e6;
+$image-to-main-color-filter: none;
+$filter-button-color: #000;
+$select-background-image-chevron: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23343a40' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
+$calendar-in-selecting-color: #1F1F1F;
+$filter-secondary-button-color: unset;
+$filter-secondary-button-border-color: #000;
+$filter-secondary-button-text-color: $filter-secondary-button-border-color;
+$pagination-background: #fff;
+
+$panel-verification-warning-border-0: #F6AE2D;
+$panel-verification-warning-background-0: #F6AE2D05;
+$panel-verification-warning-border-1: #3B8FDF;
+$panel-verification-warning-background-1: #3B8FDF05;
+$panel-verification-warning-border-2: #4DAA57;
+$panel-verification-warning-background-2: #4DAA5705;
+$panel-title-font-size: 14px;
+$panel-title-font-weight: 400;
+$panel-title-line-height: 32px;
+
+$modal-footer-justify-content: center;
+
+$loader-size: 32px;
+$loader-border-width: 5px;
+
+// Sidebar
+$sidebar-background: #1F1F1F;
+$sidebar-font-color: #fff;
+$sidebar-menu-item-color: #fff;
+$sidebar-menu-active-item-background: #a6a6a6;
+$sidebar-menu-active-item-color: $black;
+$sidebar-menu-item-hover: #E8E8E8;
+$sidebar-menu-item-image-active: none;
+$sidebar-menu-item-icon: invert(0%);
+$sidebar-menu-item-border-radius: 8px;
+$sidebar-menu-item-hover-color: $sidebar-menu-active-item-color;
+
+//Images
+$icon-color: invert(0%);
+
+//Backgrounds
+$background-main: #F3F5F5;
+$registration-background: $grey-light;
+$background-accent: #fff;
+
+//Buttons
+$primary-button-background: #1F1F1F;
+$primary-button-active-background: #090909;
+$primary-button-disabled-background: #A6A6A6;
+$primary-button-color: #FFFFFF;
+
+$secondary-button-background: $white;
+$secondary-button-border-color: $black;
+$secondary-button-color: $black;
+$secondary-button-transaction-filter-button-border: $secondary-button-border-color;
+
+$accent-button-background: $main-background;
+
+$stroke-button-color: unset;
+$stroke-button-border-color: #000;
+
+$button-border-radius: 8px;
+$button-font-size: 20px;
+$button-padding-y-lg: 8px;
+$button-padding-y-md: 4px;
+$primary-button-line-height: 30px;
+$button-l-size-min-width: 108px;
+$button-l-size-height: 52px;
+$button-m-size-min-width: 108px;
+$button-m-size-height: 40px;
+
+$create-payment-button-padding-y-lg: 12px;
+
+//Inputs
+$input-active-outline-color: $main-color;
+
+//Table
+$table-row-hover-background: #E8E8E8;
+$table-header-font-weight: 500;
+
+//Tabs
+$tab-active-color: $main-color;
+$tab-hover-color: $main-color;
+
+//Fonts
+$font-family-manrope: 'Manrope', sans-serif;
+
+$font-family-main: $font-family-manrope;
+$font-family-main-weight: 400;
+$font-family-secondary: $font-family-manrope;
+
+//Icons
+$profile-icon: #494949;
+$refund-icon: #494949;
+$download-icon: #494949;
+$notification-icon: #494949;
+$filter-icon: #ffffff;
+$primary-icon-fill: #494949;
+$primary-icon-stroke: #494949;
+$accent-icon-fill: #ffffff;
+$accent-icon-stroke: #ffffff;
+
+
+//Loader
+$loader-overlay-background: rgba(255, 255, 255, 0.5);
+
+$notification-counter-color: #00A1FA;
+$notification-top-position: 54px;
+
+$support-chat-highlight-color:#00A1FA;
+

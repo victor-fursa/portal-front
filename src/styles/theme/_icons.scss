@@ -1,0 +1,42 @@
+.profile-icon {
+  min-width: 20px;
+  fill: $profile-icon;
+}
+
+.refund-icon {
+  min-width: 20px;
+  stroke: $refund-icon;
+}
+
+.download-icon {
+  min-width: 20px;
+  stroke: $download-icon;
+}
+
+.filter-icon {
+  min-width: 20px;
+  stroke: $filter-icon;
+}
+.notification-icon {
+  min-width: 20px;
+
+  stroke: $notification-icon;
+}
+
+.primary-icon-fill {
+  fill: $primary-icon-fill;
+  min-width: 20px;
+}
+
+.primary-icon-stroke {
+  stroke: $primary-icon-stroke;
+  min-width: 20px;
+}
+.accent-icon-fill {
+  stroke: $accent-icon-fill;
+  min-width: 20px;
+}
+.accent-icon-stroke {
+  stroke: $accent-icon-stroke;
+  min-width: 20px;
+}

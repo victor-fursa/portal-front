@@ -1,0 +1,154 @@
+@import "@project/variables";
+
+
+.notification-container {
+  position: absolute;
+  top: 44px;
+  right: 80px;
+  z-index: 999;
+  .notification-list-wrapper {
+    z-index: 1;
+  }
+  .notification-trigger-button {
+    background-color: transparent;
+    height: 64px;
+  }
+
+  .notification-count {
+    background-color: $notification-counter-color;
+    color: #FFFFFF;
+    width: 24px;
+    line-height: 22px;
+    font-size: 11px;
+    font-weight: 600;
+    border-radius: 50%;
+    position: absolute;
+    right: -8px;
+    top: 0;
+  }
+}
+
+.notification-list-wrapper {
+  position: absolute;
+  top: 48px;
+  max-height: 302px;
+  width: 360px;
+  overflow: hidden;
+  right: 0;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.10);
+  background: #FFF;
+  box-shadow: 0 100px 80px 0 rgba(0, 0, 0, 0.07), 0 41.778px 33.422px 0 rgba(0, 0, 0, 0.05), 0 22.336px 17.869px 0 rgba(0, 0, 0, 0.04), 0 12.522px 10.017px 0 rgba(0, 0, 0, 0.04), 0 6.65px 5.32px 0 rgba(0, 0, 0, 0.03), 0 2.767px 2.214px 0 rgba(0, 0, 0, 0.02);
+
+  .notification-list {
+    padding: 16px 8px;
+    max-height: 262px;
+    overflow-y: auto;
+  }
+
+  .mark-all-as-read-block {
+    padding: 0 16px;
+    display: flex;
+    height: 40px;
+    width: 100%;
+    background-color: #FFFFFF;
+    line-height: 40px;
+    justify-content: flex-end;
+    font-size: 12px;
+
+    .link {
+      color: $notification-counter-color;
+      padding: 0 8px;
+    }
+  }
+
+  .empty-view {
+    min-height: 160px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 0 16px;
+
+    .title {
+      font-size: 16px;
+      color: black;
+      font-weight: 500;
+    }
+
+    .message {
+      font-size: 14px;
+      opacity: 0.6;
+    }
+  }
+
+  .notification-item {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding: 4px 8px;
+    color: black;
+
+    &:not(:last-child) {
+      margin-bottom: 12px;
+    }
+
+    &.new {
+      background-color: rgba($notification-counter-color, 0.06);
+    }
+
+    &.read {
+      background-color: #FFFFFF;
+    }
+
+    .title {
+      font-size: 16px;
+      font-weight: 500;
+      margin-bottom: 4px;
+    }
+
+    .message {
+      font-size: 14px;
+      margin-bottom: 4px;
+      opacity: 0.6;
+    }
+
+    .date {
+      font-size: 12px;
+    }
+    &:hover .delete-notification-icon  {
+      display: flex;
+    }
+    .delete-notification-icon {
+      display: none;
+      position: absolute;
+      justify-content: center;
+      align-items: center;
+      right: 8px;
+      top: 50%;
+      transform: translateY(-50%);
+      height: 40px;
+      width: 40px;
+      border-radius: 50%;
+      z-index: 1;
+      &:hover {
+        background-color: rgba(156, 156, 156, 0.2);
+      }
+    }
+  }
+}
+
+@media (max-width: 1480px) {
+  .notification-container {
+    right: 20px;
+    top: 36px;
+  }
+}
+
+@media (max-width: 576px) {
+  .notification-container {
+    top: 0;
+    right: 12px;
+  }
+}

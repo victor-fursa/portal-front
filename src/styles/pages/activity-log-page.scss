@@ -1,0 +1,29 @@
+.activity-log-filter-container {
+  .activity-log-period-control {
+    max-width: 380px;
+  }
+}
+
+/** Table Columns **/
+.activity-log-user-name {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 16px;
+}
+.activity-log-user-email {
+  font-size: 12px;
+  line-height: 14px;
+}
+
+.activity-log-date {
+  font-size: 12px;
+  line-height: 18px;
+}
+
+@media (max-width: 991px) {
+  .activity-log-filter-container {
+    .activity-log-period-control {
+      max-width: 220px;
+    }
+  }
+}

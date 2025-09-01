@@ -1,0 +1,91 @@
+@import "@project/variables";
+
+.merchant-profile-panel {
+  width: 400px;
+  form {
+    display: block !important;
+    margin-top: 40px;
+
+    .profile-form-heading {
+      font-size: 20px;
+      line-height: 28px;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    .form-control:disabled {
+      background-color: $input-background;
+    }
+
+    .btn-change-password {
+      color: $primary-button-background;
+      border: 1px solid $primary-button-background;
+      border-radius: $button-border-radius;
+      padding: 10px 12px;
+      font-size: 14px;
+      line-height: 20px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      margin-top: 8px;
+      display: inline-block;
+    }
+
+    .county-select {
+      #rfs-btn {
+        border-radius: 8px;
+        background-color: $input-background;
+        color: $main-font;
+        border-color: $input-border-color;
+        height: 54px;
+      }
+      svg {
+        position: unset;
+      }
+    }
+  }
+  .panel-verification-warning {
+    border-radius: 8px;
+    border: 1px solid black;
+    padding: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    &-0 {
+      border-color: $panel-verification-warning-border-0;
+      background-color: $panel-verification-warning-background-0;
+    }
+    &-1 {
+      border-color: $panel-verification-warning-border-1;
+      background-color: $panel-verification-warning-background-1;
+    }
+    &-2 {
+      border-color: $panel-verification-warning-border-2;
+      background-color: $panel-verification-warning-background-2;
+    }
+
+    img {
+      margin-right: 8px;
+    }
+
+    .panel-verification-warning-text {
+      font-size: 18px;
+      line-height: 20px;
+      font-weight: 600;
+    }
+
+    .btn-verify {
+      font-size: 14px;
+      line-height: 20px;
+      font-weight: 600;
+      padding: 10px 12px;
+      text-decoration: none;
+      border: 1px solid $main-font;
+      border-radius: $button-border-radius;
+      color: $main-font;
+      &:hover {
+        color: $main-font;
+      }
+    }
+  }
+}

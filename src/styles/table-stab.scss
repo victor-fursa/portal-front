@@ -1,0 +1,36 @@
+@import "@project/variables";
+
+.stab-container {
+  width: 100%;
+  position: relative;
+  .backround-stub {
+    width: 100%;
+    height: 48px;
+    margin-bottom: 6px;
+    border-radius: 8px;
+    background-color: $card-background;
+    opacity: 0.2;
+  }
+  .stab-image-container {
+    position: absolute;
+    top: 200px;
+    width: 280px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    left: 0;
+    right: 0;
+    margin-left: auto;
+    margin-right: auto;
+    img {
+      width: 56px;
+      margin-bottom: 11px;
+    }
+    .stab-text {
+      text-align: center;
+      color: $font-color;
+      font-size: 20px;
+      line-height: 26px;
+    }
+  }
+}

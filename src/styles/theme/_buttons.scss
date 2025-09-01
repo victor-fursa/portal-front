@@ -1,0 +1,118 @@
+.ui-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-color: transparent;
+  border-width: 1px;
+  outline: none;
+  border-radius: $button-border-radius;
+  font-size: $button-font-size;
+  cursor: pointer;
+  padding: $button-padding-y-lg 16px;
+  gap: 8px;
+
+  &:disabled {
+    pointer-events: none;
+    opacity: 0.6;
+  }
+
+  &.btn-l-size {
+    font-size: 14px;
+    height: $button-l-size-height;
+    min-width: $button-l-size-min-width;
+  }
+
+  &.btn-m-size {
+    font-size: 14px;
+    height: $button-m-size-height;
+    min-width: $button-m-size-min-width;
+  }
+
+  &.secondary-button {
+    color: $secondary-button-color;
+    background-color: $secondary-button-background;
+    border-color: $secondary-button-border-color;
+  }
+
+  &.close-button {
+    background-color: $accent-button-background !important;
+    border: $accent-button-background !important;
+  }
+
+  &.apply-button {
+    background-color: $filter-button-color !important;
+    border: $filter-button-color !important;
+    color: #FFFFFF;
+  }
+
+  &.accent-button {
+    background-color: $filter-secondary-button-color;
+    border-color: $filter-secondary-button-border-color;
+    color: $filter-secondary-button-text-color;
+  }
+
+  &.transparent-button {
+    background-color: transparent;
+    border-color: transparent;
+    color: $secondary-button-color;
+    font-weight: 600;
+  }
+
+  &.stroke-black-button {
+    border-color: #000000;
+    background-color: transparent;
+    color: #000000;
+  }
+  &.table-column-visibility-toggle {
+    min-width: auto;
+    padding-right: 12px;
+    padding-left: 12px;
+  }
+  &.icon-button {
+    border-radius: 50%;
+    padding: 0;
+
+    &.btn-l-size {
+      min-width: 52px;
+    }
+
+    &.btn-m-size {
+      min-width: 40px;
+    }
+  }
+}
+
+
+//old
+.btn-ok {
+  border-radius: $button-border-radius;
+  cursor: pointer;
+  color: white;
+  background-color: $accent-button-background;
+  font-size: 14px;
+  line-height: 20px;
+  padding: $button-padding-y-lg 6px;
+  width: 110px;
+  text-align: center;
+}
+
+.button-filter {
+  border: 1px solid;
+  border-radius: $button-border-radius;
+  padding: $button-padding-y-lg 16px;
+  font-size: 14px;
+  line-height: 20px;
+  cursor: pointer;
+  background-color: $filter-secondary-button-color;
+  border-color: $filter-secondary-button-border-color;
+
+  img {
+    margin-right: 8px;
+    filter: $icon-color;
+  }
+
+  &.button-action {
+    background-color: unset;
+    border-color: unset;
+  }
+}

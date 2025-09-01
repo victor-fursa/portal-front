@@ -1,0 +1,36 @@
+.limits-form-container {
+  max-width: 800px;
+  background-color: #fff;
+  border-radius: 8px;
+
+  .limits-range {
+    max-width: 440px;
+  }
+
+  .limits-label {
+    line-height: 54px;
+  }
+
+  .transaction-title {
+    margin-right: 38px;
+  }
+  .transaction-min-control {
+    margin-right: 32px;
+  }
+  .day-control {
+    margin-right: 96px;
+  }
+
+  .month-control {
+    margin-right: 74px;
+  }
+
+  .countries-control {
+    max-width: 746px;
+  }
+
+  .merchant-point {
+    min-width: 400px;
+    max-width: 400px;
+  }
+}

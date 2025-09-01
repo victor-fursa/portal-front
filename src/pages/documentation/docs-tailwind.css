@@ -1,0 +1,142 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --breakpoint-desc: 1200px;
+    --breakpoint-land: 991px;
+
+    --color-bg-white: #fff;
+    --color-bg-dark: #071529;
+    --color-bg-light-gray: #cfcfcf;
+    --color-border-light: rgba(13,28,56,0.10);
+    --color-border-dark: #0D1C38;
+    --color-border-btn: rgba(155, 169, 189, 0.90);
+    --color-text-primary: rgba(0, 0, 0, 0.90);
+    --color-text-primary-dark: #9BA9BD;
+    --color-text-content-dark: rgba(255, 255, 255, 0.90);
+    --color-input-bg: rgba(255, 255, 255, 0.02);
+    --color-input-border-dark: #343F4F;
+    --color-btn-bg-hovered-dark: rgba(255, 255, 255, 0.10);
+    --color-btn-bg-active-dark: rgba(255, 255, 255, 0.24);
+    --color-btn-text-hovered-dark: #FDFDFD;
+    --color-sidebar-toggler-bg: rgba(12, 26, 45, 0.10);
+    --color-sidebar-toggler-bg-dark: #0C1A2D;
+    --color-sidebar-toggler-border-dark: #293546;
+    --color-sidebar-parent-item-bg: rgba(96, 95, 255, 0.23);
+    --color-sidebar-child-item-bg: rgba(13, 28, 56, 0.06);
+    --color-sidebar-parent-item-bg-dark: #605FFF;
+    --color-sidebar-child-item-bg-dark: #000000;
+    --color-sidebar-item-text: rgba(0, 0, 0, 0.80);
+    --color-sidebar-active-item-text: #00122C;
+    --color-sidebar-active-item-text-dark: rgba(255, 255, 255, 0.80);
+    --color-table-border: rgba(0, 0, 0, 0.12);
+    --color-table-border-dark: rgba(255, 255, 255, 0.12);
+    --color-table-header-bg: rgba(0, 0, 0, 0.05);
+    --color-table-header-bg-dark: rgba(255, 255, 255, 0.05);
+    --color-table-body-bg: rgba(0, 0, 0, 0.02);
+    --color-table-body-bg-dark: rgba(255, 255, 255, 0.02);
+    --color-table-body-text: rgba(0, 0, 0, 0.7);
+    --color-table-body-text-dark: rgba(255, 255, 255, 0.7);
+    --color-regular-code: rgba(96,95,255,0.70);
+    --color-pink: #FF3489;
+    --color-text-search-result-title: rgba(96, 95, 255, 0.90);
+    --color-text-search-highlight: #FEEACB;
+}
+
+
+.digimeth-theme .active-item {
+    background-color: #DAF7F1 !important;
+}
+.dark .digimeth-theme .active-item {
+    background-color: #00997A !important;
+}
+.paio-theme .active-item {
+    background-color: #8080FF !important;
+}
+.dark .paio-theme .active-item {
+    background-color: #8080FF !important;
+}
+.myaupay-theme .active-item {
+    background-color: rgba(96, 95, 255, 0.23) !important;
+}
+.dark .myaupay-theme .active-item {
+    background-color: #605FFF !important;
+}
+.novatum-theme .active-item {
+    background-color: rgba(96, 95, 255, 0.23) !important;
+}
+.dark .novatum-theme .active-item {
+    background-color: #202E55 !important;
+}
+.smartflow-theme .active-item {
+    background-color: #00A1FA !important;
+}
+.dark .smartflow-theme .active-item {
+    background-color: #202E55 !important;
+}
+.gangapay-theme .active-item {
+    background-color: #FFEA00 !important;
+}
+.dark .gangapay-theme .active-item {
+    background-color: #202E55 !important;
+}
+.lynxpay-theme .active-item {
+    background-color: #00A1FA !important;
+}
+.dark .lynxpay-theme .active-item {
+    background-color: #202E55 !important;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active  {
+    -webkit-box-shadow: 0 0 0 1000px transparent inset !important;
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+    background-color: transparent !important;
+    outline: none !important;
+}
+
+* {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+*::-webkit-scrollbar {
+    display: none;
+}
+
+input{
+    outline: none !important;
+    border: none !important;
+}
+
+.container {
+    margin-left: auto;
+    margin-right: auto;
+    width: calc(100% - (48px + 48px));
+}
+
+pre {
+    padding: 5px;
+    margin: 15px;
+    color: var(--color-regular-code);
+}
+.string {
+    color: #00C784;
+}
+.number {
+    color: #E89D52;
+}
+.boolean {
+    color: blue;
+}
+.null {
+    color: magenta;
+}
+.key {
+    color: rgba(96, 95, 255, 0.70);
+}
+a{
+    color: var(--color-sidebar-parent-item-bg-dark);
+}

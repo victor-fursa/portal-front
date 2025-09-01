@@ -1,0 +1,97 @@
+@import "@project/variables";
+
+.cursor-pointer {
+ cursor: pointer;
+}
+.registration {
+  .navbar {
+    background-color: $registration-background;
+    border-bottom: 1px solid $grey-lightest;
+  }
+  #wrap {
+    background-color: $registration-background;
+  }
+
+  footer {
+    border-top: 1px solid $grey-lightest;
+    background-color: $registration-background;
+    color: $black;
+  }
+
+  label, .panel-heading {
+    color: black;
+  }
+  .form-control {
+    background-color: $white;
+    color: $black;
+  }
+
+  .checkbox-group label {
+    color: $grey-color;
+  }
+
+  .login-form .form-control:focus {
+    background-color: $white;
+    color: $black;
+  }
+
+  .btn:first-child:active, .btn:disabled {
+    background-color: $primary-button-background;
+    opacity: 50%;
+    border-color: $primary-button-background;
+  }
+
+  .panel-heading-helper-address {
+    color: $black;
+  }
+
+  .countdown-timer {
+    font-size: 14px;
+    line-height: 20px;
+    color:  $primary-button-background;
+    text-align: center;
+  }
+
+  .panel-heading-company-data {
+    margin-bottom: 24px;
+    font-size: 24px;
+    letter-spacing: -0.5px;
+  }
+
+  .react-flags {
+    ul {
+      color: black;
+      svg {
+        position: unset;
+      }
+    }
+    button {
+      background-color: white;
+      border-radius: 8px;
+      height: 54px;
+    }
+  }
+  .login-form svg {
+    position: unset;
+  }
+
+  .white-panel {
+    background-color: $white;
+    border-radius: 8px;
+    padding: 32px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    img {
+      width: 48px;
+      height: 48px;
+      margin-bottom: 24px;
+    }
+    .panel-heading {
+      font-size: 18px;
+    }
+  }
+}
+#google-form-container {
+  text-align: center;
+}

@@ -1,0 +1,219 @@
+.table-active-rows {
+  tr:hover td {
+    cursor: pointer;
+    background-color: $table-row-hover-background;
+  }
+}
+
+.table-container {
+  :not(.ui-table) {
+    //position: relative;
+
+    tr td {
+      color: $font-color;
+      background-color: $background-accent;
+      border-bottom-width: 0;
+    }
+
+    tr:hover td {
+      background-color: $table-row-hover-background;
+    }
+
+    thead tr th {
+      color: $font-color;
+      background-color: $background-accent;
+      border-top-color: $border-main;
+      border-bottom-color: $border-main;
+      border-top-width: 1px;
+      border-bottom-width: 1px;
+
+      &:first-child {
+        border-left-color: $border-main;
+        border-left-width: 1px;
+      }
+
+      &:last-child {
+        border-right-color: $border-main;
+        border-right-width: 1px;
+      }
+    }
+  }
+}
+
+.table-container {
+  overflow-y: auto;
+}
+
+.table {
+  border-collapse: separate;
+  border-spacing: 0 12px;
+
+  .thead-center tr th {
+    vertical-align: middle;
+    text-align: center;
+  }
+
+  th {
+    padding: 24px 12px !important;
+    font-size: 12px;
+    line-height: 12px;
+    text-transform: uppercase;
+    color: $font-color;
+    background-color: $background-accent;
+    border-bottom-width: 0;
+  }
+
+  td {
+    padding: 24px 12px !important;
+    font-size: 12px;
+    line-height: 12px;
+    color: $font-color;
+    background-color: $background-accent;
+    border-bottom-width: 0;
+  }
+
+  tr th:first-child, tr td:first-child {
+    border-bottom-left-radius: 8px;
+    border-top-left-radius: 8px;
+  }
+
+  tr th:last-child, tr td:last-child {
+    border-bottom-right-radius: 8px;
+    border-top-right-radius: 8px;
+  }
+
+  .wide-column {
+    width: 40%;
+  }
+}
+
+/* Redesigned version */
+.ui-table {
+  border-collapse: separate;
+  border-spacing: 0 12px;
+  width: 100%;
+
+  .ui-table-cell {
+    color: $font-color;
+    background-color: $background-accent;
+    border-bottom-width: 0;
+  }
+
+  .ui-table-row:hover .ui-table-cell {
+    background-color: $table-row-hover-background;
+    cursor: pointer;
+  }
+
+  .ui-table-row td:first-child,
+  .ui-table-header-row th:first-child {
+    position: sticky;
+    left: 0;
+    background: $background-accent;
+    z-index: 2;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.05);
+  }
+
+  .ui-table-cell {
+    padding: 24px 12px !important;
+    font-size: 12px;
+    line-height: 12px;
+    color: $font-color;
+    background-color: $background-accent;
+    border-bottom-width: 0;
+  }
+
+  .ui-table-header-cell {
+    padding: 24px 12px !important;
+    font-size: 12px;
+    line-height: 12px;
+    font-weight: $table-header-font-weight;
+    text-transform: uppercase;
+    color: $font-color;
+    background-color: $background-accent;
+  }
+
+  .ui-table-header-cell, .ui-table-cell {
+    &:first-child {
+      border-bottom-left-radius: 8px;
+      border-top-left-radius: 8px;
+    }
+
+    &:last-child {
+      border-bottom-right-radius: 8px;
+      border-top-right-radius: 8px;
+    }
+  }
+}
+
+.ui-table-mobile {
+  .panel {
+    padding: 32px 16px;
+    margin-bottom: 8px;
+    background-color: $background-accent;
+    border-radius: 8px;
+  }
+  .panel .panel-body {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+  }
+  .panel .panel-body-line {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+  }
+  .panel  .panel-body-line-header {
+    color: $grey-color;
+    font-size: 14px;
+    max-width: 50%;
+  }
+
+  .panel .panel-body-line-value {
+    font-size: 14px;
+    max-width: 50%;
+    text-align: right;
+
+    .action-button {
+      border: 1px solid $grey-color;
+      border-radius: $button-border-radius;
+      padding: $button-padding-y-md;
+      display: flex;
+      img{
+        width: 16px;
+        height: 16px;
+      }
+    }
+  }
+
+}
+
+/* Transactions table */
+.tr-date-process {
+  .date-process-inner {
+    max-width: 80px;
+    width: 80px;
+    text-wrap: pretty;
+  }
+}
+
+/** Table Filter **/
+.ui-filter-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  font-size: $panel-title-font-size;
+  line-height: $panel-title-line-height;
+  font-weight: $panel-title-font-weight;
+  background-color: $background-accent;
+  border-radius: 8px;
+  padding: 20px;
+  gap: 16px;
+}
+
+
+@media (max-width: 991px) {
+  /** Table Filter **/
+  .ui-filter-container {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,10 @@
+@import "@project/variables";
+
+:export {
+  mainColor: $main-color;
+  chartGridColor: $grey-border-light;
+  chartTiksColor: $grey-border-light;
+  chartGradientStart: rgb(216, 178, 255, 0.5);
+  chartLineColor: $main-color;
+  pieEmptyBackground: $background-main;
+}

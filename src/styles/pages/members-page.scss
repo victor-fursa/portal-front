@@ -1,0 +1,85 @@
+.members-page {
+
+  .member-status {
+    max-width: 220px;
+    width: fit-content;
+    margin: auto;
+    border-radius: 24px;
+    height: 20px;
+    line-height: 20px;
+    padding: 0 8px;
+    font-size: 11px;
+    color: #FFFFFF;
+  }
+  .edit-user-header-cell {
+    display: none;
+  }
+}
+
+/** Edit user form **/
+.edit-user-modal {
+  .modal-dialog {
+    min-width: fit-content;
+  }
+
+
+  .edit-user-form {
+    padding: 0 8px;
+
+    > *:not(:last-child) {
+      margin-bottom: 24px;
+    }
+  }
+}
+.members-page .ui-filter-container {
+  align-items: flex-end;
+}
+
+@media (max-width: 1080px) {
+  .members-page .ui-filter-container {
+    .invite-member {
+      position: absolute;
+      right: 60px;
+      top: 0;
+    }
+  }
+}
+
+@media (max-width: 991px) {
+  .members-page .ui-filter-container {
+    align-items: center;
+    .ui-search-control {
+      width: 470px;
+    }
+  }
+}
+
+@media (max-width: 840px) {
+  .members-page .ui-filter-container {
+    .members-filter-left-block {
+      width: 100%;
+      flex-direction: column;
+      gap: 8px !important;
+    }
+    .members-filter-right-block {
+      width: 100%;
+    }
+    .ui-search-control {
+      width: 100%;
+      margin-top: 16px ;
+    }
+  }
+}
+
+@media (max-width: 576px) {
+  .members-page .ui-filter-container {
+    margin-bottom: 8px ;
+
+    .invite-member {
+      right: 0;
+    }
+  }
+  .members-page .edit-user-header-cell {
+    display: block;
+  }
+}

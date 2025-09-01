@@ -1,0 +1,42 @@
+@import "@project/variables";
+
+.panel-info {
+  border: 1px solid $grey-border;
+  border-radius: 8px;
+  background: $card-background;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 24px;
+
+
+  .panel-head {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+    flex-grow: 1;
+    align-items: center;
+    .panel-head-name {
+      font-size: 16px;
+      line-height: 24px;
+      font-weight: 500;
+    }
+  }
+  .panel-head-small {
+    margin-bottom: 0;
+  }
+  .panel-head-value {
+    font-weight: 600;
+    font-size: 17px;
+    margin-left: auto;
+  }
+  .panel-body {
+    font-size: 26px;
+    line-height: 32px;
+    font-weight: 700;
+  }
+  .panel-footer {
+    font-size: 16px;
+    line-height: 32px;
+    color: $grey-color;
+  }
+}
