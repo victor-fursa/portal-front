@@ -90,7 +90,7 @@ export const ProtectedLayout = () => {
                         {outlet}
                         {/* Your other content */}
                     </div>
-                    <SupportChat />
+                    {/*<SupportChat />*/}
                     <ToastNotification />
                 </div>
             </div>
