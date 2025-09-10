@@ -54,11 +54,11 @@ export const PayoutTransactions = () => {
     const clearedFilters = {
         payment_status_id: null,
         payment_type_id: null,
-        transaction_id: null,
+        transaction_id: '',
         merchant_point_id: [],
         date_from: today,
         date_to: tomorrow,
-        amount: null,
+        amount: '',
         currency: [],
         country_code: [],
         bank_name: [],

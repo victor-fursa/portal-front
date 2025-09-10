@@ -1,7 +1,7 @@
 import Modal from "react-bootstrap/Modal";
 import { useTranslation } from "react-i18next";
 import { useDispatch, useSelector } from "react-redux";
-import { useState } from "react";
+import {useEffect, useState} from "react";
 import Loader from "@/*/component/ui/loader/Loader.jsx";
 import Button, { ButtonTypeEnum } from "@/*/component/ui/button/button.jsx";
 import { transactionCreateListReportAction } from "@actions/transactions-create-list-report.js";
@@ -32,23 +32,27 @@ const CreateReportModal = ({showCreateReportModal, onCloseCreateReportModal, fil
     };
     const handleDownloadCSV = () => {
         downloadTransactionsList(
-                filter,
-                Object.keys(selectedFieldOptions).filter(key => selectedFieldOptions[key]).map(key => parseInt(key)),
-                2
+            filter,
+            Object.keys(selectedFieldOptions).filter(key => selectedFieldOptions[key]).map(key => parseInt(key)),
+            2
         );
     }
     const handleDownloadXLS = () => {
         downloadTransactionsList(
-                filter,
-                Object.keys(selectedFieldOptions).filter(key => selectedFieldOptions[key]).map(key => parseInt(key)),
-                1
+            filter,
+            Object.keys(selectedFieldOptions).filter(key => selectedFieldOptions[key]).map(key => parseInt(key)),
+            1
         );
     }
 
     const downloadTransactionsList = async (filter, fields, downloadedFileType) => {
         try {
             setLoading(true);
-            const response = await dispatch(transactionCreateListReportAction(filter, fields, downloadedFileType));
+            const response = await dispatch(transactionCreateListReportAction(
+                Object.fromEntries(Object.entries(filter).map(([key, value]) => [key, value === '' ? null : value])),
+                fields,
+                downloadedFileType
+            ));
             setSuccessDownloadedReport(response.data.status === 2);
             setStep('message');
         } catch (error) {
@@ -57,6 +61,10 @@ const CreateReportModal = ({showCreateReportModal, onCloseCreateReportModal, fil
             setLoading(false);
         }
     };
+
+    useEffect(() => {
+        setStep('action');
+    }, [showCreateReportModal]);
 
     return (
             <Modal className="refund-modal download-modal" show={showCreateReportModal}
